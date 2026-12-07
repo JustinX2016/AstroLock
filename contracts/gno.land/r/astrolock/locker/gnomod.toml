@@ -1,0 +1,2 @@
+module = "gno.land/r/astrolock/locker"
+gno = "0.9"

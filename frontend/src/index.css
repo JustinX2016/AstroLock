@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  color-scheme: light;
+}
+
+html.dark {
+  color-scheme: dark;
+}
+
+@layer base {
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  code,
+  pre,
+  .font-mono {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle overhead atmospheric sheen — restrained monochrome obsidian */
+.obsidian-canvas {
+  background-color: #09090c;
+  background-image: radial-gradient(
+    ellipse 60% 35% at 50% -10%,
+    rgba(148, 163, 184, 0.075),
+    transparent
+  );
+}
+
+.daylight-canvas {
+  background-color: #f8f9fb;
+  background-image: radial-gradient(
+    ellipse 60% 35% at 50% -10%,
+    rgba(59, 130, 246, 0.045),
+    transparent
+  );
+}
+
+.vault-card {
+  box-shadow: 0 1px 2px rgba(9, 9, 11, 0.04);
+}
+
+.dark .vault-card {
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04);
+}

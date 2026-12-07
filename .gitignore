@@ -1,0 +1,20 @@
+# Gno local dependency cache, testnet keystore & build artifacts
+contracts/.deps/
+contracts/.gnohome/
+contracts/.gnokey/
+contracts/.bin/
+
+# Frontend dependencies & build
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+*.tsbuildinfo
+
+# Local environment secrets
+.env
+.env.*
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.log
