@@ -20,9 +20,13 @@
 
 ## Documentation
 
-- **In-App Docs:** Open the **Docs** tab inside the AstroLock web dApp (includes interactive **EN / VI** switcher, live network endpoints, user walkthroughs, and copyable Gno / Adena / CLI snippets).
-- **User & Founder Guide:** [docs/USER_GUIDE.md](docs/USER_GUIDE.md) — Connecting Adena, locking GnoSwap LP NFTs, claiming swap fees while locked, vesting/splitting GRC-20 tokens, and custody verification.
-- **Developer & DEX Integration Guide:** [docs/DEVELOPER_GUIDE.md](docs/DEVELOPER_GUIDE.md) — Implementing `types.PositionAdapter`, V2 pinned governance, contract entrypoints/queries/events, and Tendermint ABCI + Adena integration.
+- **In-App Docs:** Open the **Docs** tab inside the AstroLock web dApp (interactive **EN / VI / 中文 / TR** language switcher, live network endpoints, user walkthroughs, and copyable Gno / Adena / CLI snippets).
+
+| Language | User & Founder Guide | Developer & DEX Integration Guide |
+|---|---|---|
+| **English** | [docs/USER_GUIDE.md](docs/USER_GUIDE.md) | [docs/DEVELOPER_GUIDE.md](docs/DEVELOPER_GUIDE.md) |
+| **简体中文 (Chinese)** | [docs/zh/USER_GUIDE.md](docs/zh/USER_GUIDE.md) | [docs/zh/DEVELOPER_GUIDE.md](docs/zh/DEVELOPER_GUIDE.md) |
+| **Türkçe (Turkish)** | [docs/tr/USER_GUIDE.md](docs/tr/USER_GUIDE.md) | [docs/tr/DEVELOPER_GUIDE.md](docs/tr/DEVELOPER_GUIDE.md) |
 
 ---
 
@@ -40,8 +44,10 @@ AstroLock/
 │   ├── gnoswap-adapter/                           # Mainnet/standard V2 GnoSwap adapter package
 │   └── onyx/                                      # Onyx-1 (p/nt/*, r/nt/*) V2 deployment packages (locker, types, gnoswap_bridge)
 ├── docs/
-│   ├── USER_GUIDE.md                              # End-user & project founder manual
-│   └── DEVELOPER_GUIDE.md                         # Smart contract, DEX adapter, RPC & Adena integration reference
+│   ├── USER_GUIDE.md                              # English user & founder manual
+│   ├── DEVELOPER_GUIDE.md                         # English developer & DEX integration reference
+│   ├── zh/                                        # 简体中文文档 (USER_GUIDE.md, DEVELOPER_GUIDE.md)
+│   └── tr/                                        # Türkçe dokümantasyon (USER_GUIDE.md, DEVELOPER_GUIDE.md)
 ├── frontend/                                      # React 19 + TypeScript + Vite dApp (Vault Explorer, Lock Wizard, Docs, Sandbox)
 └── scripts/
     ├── sync-gno-deps.ps1                          # Syncs $GNOROOT/examples deps locally for offline `gno test`
